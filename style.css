@@ -1,0 +1,18 @@
+*{
+	background-color: lightpink;
+}
+h1{
+	text-align: center;
+	color : blue;
+	text-decoration: underline;
+}
+table{
+	background-color: lightgreen;
+	border-radius: 20px;
+	margin : 10px;
+	padding-inline: 10px;
+}
+form{
+	margin:10px;
+	padding:10px;
+}
